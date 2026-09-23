@@ -1,0 +1,4 @@
+# Runtime state: tailscale node identity (a secret) and logs, stream cache and downloads
+tailscale/
+stremio/stremio-cache/
+stremio/downloads/
